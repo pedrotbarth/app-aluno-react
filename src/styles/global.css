@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+:root {
+  --verde: #0F5830;
+  --verde-claro: #E3F2E8;
+  --cinza-texto: #999999;
+  --cinza-borda: #CCCCCC;
+  --cinza-fundo: #F4F5F6;
+  --azul-texto: #1F2A37;
+  --branco: #FFFFFF;
+  --erro: #C0392B;
+  --raio: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--azul-texto);
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input {
+  font-family: inherit;
+}

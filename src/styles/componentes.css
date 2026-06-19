@@ -1,0 +1,60 @@
+/* InputField */
+.input-field {
+  margin-bottom: 4px;
+}
+
+.input-field input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--cinza-borda);
+  border-radius: var(--raio);
+  font-size: 14px;
+  outline: none;
+}
+
+.input-field input:focus {
+  border-color: var(--verde);
+}
+
+.input-field input.input-com-erro {
+  border-color: var(--erro);
+}
+
+.input-erro-msg {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--erro);
+}
+
+/* Botao */
+.botao {
+  padding: 12px 20px;
+  border-radius: var(--raio);
+  border: none;
+  font-size: 14px;
+  font-weight: 700;
+  width: 100%;
+  margin-top: 24px;
+  transition: opacity 0.15s ease;
+}
+
+.botao:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.botao--primario {
+  background-color: var(--verde);
+  color: var(--branco);
+}
+
+.botao--primario:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.botao--secundario {
+  background-color: var(--branco);
+  color: var(--verde);
+  border: 1px solid var(--verde);
+}

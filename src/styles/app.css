@@ -1,0 +1,461 @@
+.app-layout {
+  min-height: 100vh;
+  background-color: var(--cinza-fundo);
+}
+
+.app-conteudo {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.texto-apoio {
+  color: var(--cinza-texto);
+}
+
+/* Topo de navegação */
+.topo-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+  background-color: var(--branco);
+  border-bottom: 1px solid var(--cinza-borda);
+}
+
+.topo-nav__marca {
+  display: flex;
+  flex-direction: column;
+}
+
+.topo-nav__marca strong {
+  color: var(--verde);
+  font-size: 18px;
+}
+
+.topo-nav__marca span {
+  font-size: 12px;
+  color: var(--cinza-texto);
+}
+
+.topo-nav__links {
+  display: flex;
+  gap: 24px;
+}
+
+.topo-nav__link {
+  text-decoration: none;
+  color: var(--azul-texto);
+  font-size: 14px;
+  font-weight: 500;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+
+.topo-nav__link.active {
+  color: var(--verde);
+  border-bottom-color: var(--verde);
+}
+
+.topo-nav__usuario {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.topo-nav__sair {
+  border: none;
+  background: none;
+  color: var(--cinza-texto);
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+/* Card genérico */
+.card {
+  background-color: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  border-radius: var(--raio);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.badge--progresso,
+.badge--ativo {
+  background-color: var(--verde-claro);
+  color: var(--verde);
+}
+
+.badge--inativo {
+  background-color: #eef1f4;
+  color: #5b6b7c;
+}
+
+/* Barra de progresso */
+.barra-progresso {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background-color: #e6e8eb;
+  overflow: hidden;
+  margin: 8px 0 4px;
+}
+
+.barra-progresso__preenchida {
+  height: 100%;
+  background-color: var(--verde);
+  border-radius: 999px;
+}
+
+.barra-progresso__valor {
+  font-size: 12px;
+  color: var(--cinza-texto);
+}
+
+/* Card de disciplina resumida no dashboard */
+.card-disciplina-resumo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Grid de indicadores no dashboard */
+.grid-indicadores {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.card-indicador {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.card-indicador span {
+  font-size: 13px;
+  color: var(--cinza-texto);
+}
+
+.card-indicador strong {
+  font-size: 28px;
+  color: var(--azul-texto);
+}
+
+.card-indicador small {
+  font-size: 12px;
+  color: var(--cinza-texto);
+}
+
+/* Grid de disciplinas */
+.grid-disciplinas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.card-disciplina__cabecalho {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.card-disciplina__progresso {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.botao--bloco {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.card-disciplina__acoes {
+  display: flex;
+  gap: 12px;
+}
+
+.card-disciplina__acoes .botao {
+  margin-top: 16px;
+}
+
+.painel-professor {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #eef1f4;
+}
+
+.tutor-card-resultado--compacto {
+  padding: 0;
+  border: none;
+}
+
+.tutor-card-resultado--compacto img {
+  width: 48px;
+  height: 48px;
+}
+
+.tutor-card-resultado--compacto h4 {
+  margin: 0 0 2px;
+  font-size: 14px;
+}
+
+.tutor-card-resultado--compacto p {
+  margin: 0;
+  font-size: 13px;
+}
+
+/* Perfil */
+.perfil-cabecalho {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.perfil-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: var(--verde);
+  color: var(--branco);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.perfil-abas {
+  display: flex;
+  gap: 24px;
+  border-bottom: 1px solid var(--cinza-borda);
+  margin-bottom: 24px;
+}
+
+.perfil-aba {
+  background: none;
+  border: none;
+  padding: 8px 0;
+  font-size: 14px;
+  color: var(--cinza-texto);
+  border-bottom: 2px solid transparent;
+}
+
+.perfil-aba--ativa {
+  color: var(--verde);
+  border-bottom-color: var(--verde);
+  font-weight: 700;
+}
+
+.perfil-tabela {
+  padding: 0;
+}
+
+.perfil-linha {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 1px solid #eef1f4;
+  font-size: 14px;
+}
+
+.perfil-linha:last-child {
+  border-bottom: none;
+}
+
+.perfil-linha span:first-child {
+  color: var(--cinza-texto);
+}
+
+/* TutorIA — chat */
+.chat-tutor {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 200px);
+  min-height: 420px;
+}
+
+.chat-tutor__mensagens {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 8px;
+  margin-bottom: 16px;
+}
+
+.chat-mensagem {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.chat-mensagem__avatar {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--verde);
+  color: var(--branco);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.chat-mensagem__corpo strong {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.chat-mensagem__corpo p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.chat-tutor__entrada {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 8px 8px 20px;
+  border: 1px solid var(--cinza-borda);
+  border-radius: 999px;
+  background-color: var(--branco);
+}
+
+.chat-tutor__entrada input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.chat-tutor__entrada button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--verde);
+  color: var(--branco);
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chat-tutor__entrada button:disabled {
+  opacity: 0.6;
+}
+
+.chat-tutor__aviso {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.chat-erro {
+  margin-bottom: 16px;
+}
+
+/* Animação de "digitando..." com os três pontos piscando em sequência */
+.chat-digitando span {
+  display: inline-block;
+  animation: piscar 1.2s infinite;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.chat-digitando span:nth-child(2) { animation-delay: 0.2s; }
+.chat-digitando span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes piscar {
+  0%, 80%, 100% { opacity: 0.2; }
+  40%            { opacity: 1; }
+}
+
+.mensagem-erro {
+  color: var(--erro);
+  background-color: #fdecea;
+  border-radius: var(--raio);
+  padding: 12px 16px;
+}
+
+.tutor-card-resultado {
+  display: flex;
+  gap: 16px;
+  background-color: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  border-radius: var(--raio);
+  padding: 24px;
+}
+
+.tutor-card-resultado img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .topo-nav {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .topo-nav__links {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .topo-nav__link {
+    font-size: 12px;
+  }
+
+  .app-conteudo {
+    padding: 24px 16px;
+  }
+
+  .grid-indicadores,
+  .grid-disciplinas {
+    grid-template-columns: 1fr;
+  }
+
+  .card-disciplina-resumo {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .card-disciplina__acoes {
+    flex-direction: column;
+  }
+
+  .tutor-card-resultado {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .chat-tutor {
+    height: calc(100vh - 260px);
+  }
+}

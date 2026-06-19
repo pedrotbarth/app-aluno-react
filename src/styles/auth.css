@@ -1,0 +1,118 @@
+.auth-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.auth-container > div {
+  width: 50%;
+}
+
+.auth-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  color: var(--branco);
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  background-color: var(--verde);
+}
+
+.auth-hero p {
+  display: block;
+  width: 80%;
+  font-size: 40px;
+  line-height: 1.3;
+}
+
+.auth-hero p span {
+  display: block;
+  margin-top: 30px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.auth-formulario {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-formulario > div {
+  width: 70%;
+  max-width: 380px;
+}
+
+.auth-formulario h1 {
+  margin-bottom: 8px;
+}
+
+.auth-formulario > div > p {
+  color: var(--cinza-texto);
+  margin-top: 0;
+}
+
+.auth-formulario label {
+  display: block;
+  margin-top: 24px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.auth-formulario label a {
+  float: right;
+  font-weight: 400;
+}
+
+.auth-formulario .registre-se {
+  text-align: center;
+  color: var(--cinza-texto);
+}
+
+.auth-formulario a {
+  color: var(--verde);
+  text-decoration: none;
+}
+
+.auth-formulario a:hover {
+  text-decoration: underline;
+}
+
+.auth-passo {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: var(--verde-claro);
+  color: var(--verde);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.auth-sucesso {
+  padding: 16px;
+  border-radius: var(--raio);
+  background-color: var(--verde-claro);
+  color: var(--verde);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .auth-hero {
+    display: none;
+  }
+
+  .auth-container,
+  .auth-formulario {
+    height: 100vh;
+  }
+
+  .auth-container > div,
+  .auth-formulario > div {
+    width: 100%;
+    padding: 0 24px;
+  }
+}
